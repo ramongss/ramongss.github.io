@@ -19,7 +19,7 @@ format:
           href: https://www.linkedin.com/in/ramongomesdasilva/
           target: _blank
         - text: "{{< ai lattes >}} Lattes"
-          href: http://lattes.cnpq.br/5215999364926772
+          href: https://busca-cv-lattes.cnpq.br/curriculo/5215999364926772
           target: _blank
         - text: "{{< ai orcid >}} Orcid"
           href: https://orcid.org/0000-0001-8580-7695
