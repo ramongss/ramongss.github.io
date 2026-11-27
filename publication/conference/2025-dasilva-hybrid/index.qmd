@@ -48,8 +48,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Da Silva, Ramon Gomes, Luis Fernando Rodrigues Agottani, Anderson Schamne, et al. 2025. “Hybrid Machine Learning Models Applied to Daily Urban Water Consumption Prediction.” 2025 International Joint Conference on Neural Networks (IJCNN), June 30, 1–8. https://doi.org/10.1109/IJCNN64981.2025.11227717.
+R. G. da Silva, L. F. Agottani, A. Schamne, A. Silva, G. R. C. Possetti, L. S. Coelho, and V. C. Mariani, “Hybrid machine learning models applied to daily urban water consumption prediction,” in *International Joint Conference on Neural Networks (IJCNN)*, Rome, Italy, 2025, pp. 1–8, doi: 10.1109/IJCNN64981.2025.11227717.
 
 ```bibtex
 @inproceedings{dasilva2025hybrid,

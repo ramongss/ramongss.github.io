@@ -45,7 +45,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes Da, Victor Henrique Alves Ribeiro, Doglas Querino Dos Anjos, Matheus Henrique Dal Molin Ribeiro, and Gilberto Reynoso-Meza. 2026. “Enhancing Wind Forecasting Accuracy Using Decomposition-Based Hierarchical LSTM Model.” Paper presented at LVIII Brazilian Symposium on Operations Research. https://doi.org/10.59254/sbpo-2026-232160.
+R. G. da Silva, V. H. A. Ribeiro, D. Q. dos Anjos, M. H. D. M. Ribeiro, and G. Reynoso-Meza, “Enhancing Wind Forecasting Accuracy Using Decomposition-Based Hierarchical LSTM Model,” in *Proceedings of the LVIII Brazilian Symposium on Operations Research*, Belo Horizonte, Brazil, 2026, doi: 10.59254/sbpo-2026-232160.
 
 ```bibtex
 @inproceedings{dasilva2026enhancing,

@@ -40,7 +40,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes Da, and Oreoluwa Oluwatimilehin Oduntan. 2026. “Hierarchical Time Series ARIMA Forecasting of Influenza-Derived SARS in Brazil.” Paper presented at LVIII Brazilian Symposium on Operations Research. https://doi.org/10.59254/sbpo-2026-232206.
+R. G. da Silva and O. O. Oduntan, “Hierarchical Time Series ARIMA Forecasting of Influenza-Derived SARS in Brazil,” in *Proceedings of the LVIII Brazilian Symposium on Operations Research*, Belo Horizonte, Brazil, 2026, doi: 10.59254/sbpo-2026-232206.
 
 ```bibtex
 @inproceedings{dasilva2026hierarchical,

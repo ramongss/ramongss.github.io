@@ -44,7 +44,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, José Henrique Kleinübing Larcher, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “Seasonal-Trend and Multiobjective Ensemble Learning Model for Water Consumption Forecasting.” International Joint Conference on Neural Networks (IJCNN) (Virtual event), July, 1–8. https://doi.org/10.1109/ijcnn52387.2021.9534104.
+M. H. D. M. Ribeiro, R. G. da Silva, J. H. K. Larcher, V. C. Mariani, and L. S. Coelho, “Seasonal-trend and multiobjective ensemble learning model for water consumption forecasting,” in *International Joint Conference on Neural Networks (IJCNN)*, Virtual event, 2021, pp. 1–8, doi: 10.1109/ijcnn52387.2021.9534104.
 
 ```bibtex
 @inproceedings{ribeiro_seasonal-trend_2021,

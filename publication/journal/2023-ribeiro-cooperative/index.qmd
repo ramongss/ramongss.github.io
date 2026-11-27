@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, Gabriel Trierweiler Ribeiro, Viviana Cocco Mariani, and Leandro Santos Coelho. 2023. “Cooperative Ensemble Learning Model Improves Electric Short-Term Load Forecasting.” Chaos, Solitons & Fractals 166 (January): 112982. https://doi.org/10.1016/j.chaos.2022.112982.
+M. H. D. M. Ribeiro, R. G. da Silva, G. T. Ribeiro, V. C. Mariani, and L. dos Santos Coelho, “Cooperative ensemble learning model improves electric short-term load forecasting,” *Chaos, Solitons & Fractals*, vol. 166, Art. no. 112982, 2023, doi: 10.1016/j.chaos.2022.112982.
 
 ```bibtex
 @article{ribeiro2023cooperative,

@@ -53,7 +53,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Fernanda D’Amico, Milena A. Cardoso, Viviane R. Sommer, et al. 2023. “Classification of Leukocytes: Comparison of Different Feature Extraction and Machine Learning Approaches.” In Proceedings of the 11th International Conference on Production Research – Americas, edited by Fernando Deschamps, Edson Pinheiro De Lima, Sérgio E. Gouvêa Da Costa, and Marcelo G. Trentin. Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-36121-0_32.
+F. D. Silva, M. A. Cardoso, V. R. Sommer, E. B. Severo, R. G. da Silva, V. Tafoya-Martinez, C. Q. Cardoso, I. L. R. Silva, Ribeiro, M. V. M. Figueredo, S. R. R. Junior, V. H. Alves, and G. Reynoso-Meza, “Classification of Leukocytes: Comparison of Different Feature Extraction and Machine Learning Approaches,” in *Proceedings of the 11th International Conference on Production Research – Americas*, Cham, 2023, pp. 260–267, doi: 10.1007/978-3-031-36121-0_32.
 
 ```bibtex
 @inproceedings{damicosilva_classification_2023,

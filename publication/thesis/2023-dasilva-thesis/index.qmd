@@ -37,7 +37,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Da Silva, Ramon Gomes. 2023. “Signal Decomposition and Stacking-Ensemble Learning Approaches Applied to Time Series Forecasting.” PhD, Pontifical Catholic University of Parana. https://pergamum-biblioteca.pucpr.br/acervo/365235.
+R. G. da Silva, “Signal decomposition and stacking-ensemble learning approaches applied to time series forecasting,” Ph.D. dissertation, Pontifical Catholic University of Parana, Curitiba, Brazil, 2023.
 
 ```bibtex
 @phdthesis{dasilva_signal_2023,

@@ -44,7 +44,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes da, Matheus Henrique Dal Molin Ribeiro, Naylene Fraccanabbia, Viviana Cocco Mariani, and Leandro Santos Coelho. 2020. “Multi-Step Ahead Bitcoin Price Forecasting Based on VMD and Ensemble Learning Methods.” International Joint Conference on Neural Networks (IJCNN) (Glasgow, United Kingdom), July, 1–8. https://doi.org/10.1109/ijcnn48605.2020.9207152.
+R. G. da Silva, M. H. D. M. Ribeiro, N. Fraccanabbia, V. C. Mariani, and L. S. Coelho, “Multi-step ahead Bitcoin Price Forecasting Based on VMD and Ensemble Learning Methods,” in *International Joint Conference on Neural Networks (IJCNN)*, Glasgow, Scotland, 2020, pp. 1–8, doi: 10.1109/IJCNN48605.2020.9207152.
 
 ```bibtex
 @inproceedings{silva2020multi,

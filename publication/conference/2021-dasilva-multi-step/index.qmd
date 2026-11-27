@@ -44,9 +44,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Silva, Ramon Gomes da, Sinvaldo Rodrigues Moreno, Matheus Henrique Dal Molin Ribeiro, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “Multi-Step Wind Speed Forecasting Based on Multi-Stage Decomposition Approach.” Proceedings of the 26th International Congress of Mechanical Engineering (Florianópolis, Brazil). https://doi.org/10.26678/abcm.cobem2021.cob2021-0022.
-
+R. G. da Silva, S. R. Moreno, M. H. D. M. Ribeiro, V. Mariani, and L. Coelho, “Multi-step wind speed forecasting based on multi-stage decomposition approach,” in *Proceedings of the 26th International Congress of Mechanical Engineering*, Florianópolis, Brazil, 2021, doi: 10.26678/abcm.cobem2021.cob2021-0022.
 
 ```bibtex
 @inproceedings{silva_multi-step_2021,

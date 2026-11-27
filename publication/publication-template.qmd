@@ -43,7 +43,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Reference extracted from Zotero as Chicago Style
+Reference extracted from Zotero as IEEE Style
 
 ```bibtex
 

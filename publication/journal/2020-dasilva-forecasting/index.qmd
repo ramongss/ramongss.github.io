@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes da, Matheus Henrique Dal Molin Ribeiro, Viviana Cocco Mariani, and Leandro Santos Coelho. 2020. “Forecasting Brazilian and American COVID-19 Cases Based on Artificial Intelligence Coupled with Climatic Exogenous Variables.” Chaos, Solitons & Fractals 139 (110027). https://doi.org/10.1016/j.chaos.2020.110027.
+R. G. da Silva, M. H. D. M. Ribeiro, V. C. Mariani, and L. dos Santos Coelho, “Forecasting Brazilian and American COVID-19 cases based on artificial intelligence coupled with climatic exogenous variables,” *Chaos, Solitons & Fractals*, vol. 139, Art. no. 110027, 2020, doi: 10.1016/j.chaos.2020.110027.
 
 ```bibtex
 @article{daSilva2020forecasting,

@@ -53,7 +53,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Da Silva, Ramon G., Valeria Tafoya-Martinez, Fernanda D. Silva, et al. 2023. “Beta-hCG Test Demand Forecasting Using Stacking Ensemble-Learning and Machine Learning Approaches.” In Proceedings of the 11th International Conference on Production Research – Americas, edited by Fernando Deschamps, Edson Pinheiro De Lima, Sérgio E. Gouvêa Da Costa, and Marcelo G. Trentin. Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-36121-0_34.
+R. G. da Silva, V. Tafoya-Martinez, F. D. Silva, M. A. Cardoso, E. B. Severo, C. Q. Cardoso, M. H. D. M. Ribeiro, V. C. Mariani, and L. S. Coelho, “Beta-hCG test demand forecasting using stacking ensemble-learning and machine learning approaches,” in *Proceedings of the 11th International Conference on Production Research – Americas*, Cham, 2023, pp. 274–280, doi: 10.1007/978-3-031-36121-0_34.
 
 ```bibtex
 @inproceedings{dasilva_beta_2023,

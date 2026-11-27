@@ -40,8 +40,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-da Silva, Ramon Gomes, Matheus Henrique Dal Molin Ribeiro, and Victor Henrique Alves Ribeiro. 2026. “Improving Wind Speed Forecasts Through Multi-Stage Signal Decomposition and Hierarchical Time Series.” IEEE Access 14: 96648–66. https://doi.org/10.1109/ACCESS.2026.3707032.
-
+R. G. da Silva, M. H. D. M. Ribeiro, and V. H. A. Ribeiro, “Improving Wind Speed Forecasts Through Multi-Stage Signal Decomposition and Hierarchical Time Series,” *IEEE Access*, vol. 14, pp. 96648–96666, 2026, doi: 10.1109/ACCESS.2026.3707032.
 
 ```bibtex
 @article{dasilva2026improving,

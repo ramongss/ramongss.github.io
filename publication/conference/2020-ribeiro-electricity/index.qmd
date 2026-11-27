@@ -45,9 +45,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, Cristiane Canton, Naylene Fraccanabbia, Viviana Cocco Mariani, and Leandro Santos Coelho. 2020. “Electricity Energy Price Forecasting Based on Hybrid Multi-Stage Heterogeneous Ensemble: Brazilian Commercial and Residential Cases.” International Joint Conference on Neural Networks (IJCNN) (Glasgow, United Kingdom), July, 1–8. https://doi.org/10.1109/ijcnn48605.2020.9206691.
-
+M. H. D. M. Ribeiro, R. G. da Silva, C. Canton, N. Fraccanabbia, V. C. Mariani, and L. S. Coelho, “Electricity energy price forecasting based on hybrid multi-stage heterogeneous ensemble: Brazilian commercial and residential cases,” in *International Joint Conference on Neural Networks (IJCNN)*, Glasgow, Scotland, 2020, pp. 1–8, doi: 10.1109/IJCNN48605.2020.9206691.
 
 ```bibtex
 

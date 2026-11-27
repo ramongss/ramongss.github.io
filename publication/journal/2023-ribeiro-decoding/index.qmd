@@ -43,7 +43,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes Da Silva, José Henrique Kleinubing Larcher, Andre Mendes, Viviana Cocco Mariani, and Leandro Dos Santos Coelho. 2023. “Decoding Electroencephalography Signal Response by Stacking Ensemble Learning and Adaptive Differential Evolution.” Sensors 23 (16): 7049. https://doi.org/10.3390/s23167049.
+M. H. D. M. Ribeiro, R. G. da Silva, J. H. K. Larcher, A. Mendes, V. C. Mariani, and L. S. Coelho, “Decoding Electroencephalography Signal Response by Stacking Ensemble Learning and Adaptive Differential Evolution,” *Sensors*, vol. 23, no. 16, Art. no. 7049, 2023, doi: 10.3390/s23167049.
 
 ```bibtex
 @article{ribeiro2023Decoding,

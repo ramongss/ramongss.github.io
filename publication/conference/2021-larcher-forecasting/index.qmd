@@ -44,8 +44,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Larcher, José Henrique Kleinübing, Ramon Gomes da Silva, Matheus Henrique Dal Molin Ribeiro, Leandro Santos Coelho, and Viviana Cocco Mariani. 2021. “Forecasting COVID-19 Pandemic Using an Echo State Neural Network-Based Framework.” International Joint Conference on Neural Networks (IJCNN) (Virtual event), July, 1–8. https://doi.org/10.1109/ijcnn52387.2021.9533857.
-
+J. H. K. Larcher, R. G. da Silva, M. H. D. M. Ribeiro, L. S. Coelho, and V. C. Mariani, “Forecasting COVID-19 pandemic using an echo state neural network-based framework,” in *International Joint Conference on Neural Networks (IJCNN)*, Virtual event, 2021, pp. 1–8, doi: 10.1109/ijcnn52387.2021.9533857.
 
 ```bibtex
 @inproceedings{larcher_forecasting_2021,

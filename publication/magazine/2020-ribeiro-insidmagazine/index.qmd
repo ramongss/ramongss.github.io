@@ -42,9 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, José Henrique Kleinübing Larcher, Viviana Cocco Mariani, and Leandro Santos Coelho. 2020. “Inteligência Artificial Como Suporte a Tomada de Decisão Para Previsão de Novos Casos Do Coronavírus (COVID-19).” INSID Magazine, December.
-
+M. H. D. M. Ribeiro, R. G. da Silva, J. H. K. Larcher, V. C. Mariani, and L. S. Coelho, “Inteligência artificial como suporte a tomada de decisão para previsão de novos casos do coronavírus (COVID-19),” *INSID Magazine*, pp. 26–29, 2020.
 
 ```bibtex
 @article{ribeiro2020insidmagazine,

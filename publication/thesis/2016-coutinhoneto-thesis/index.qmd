@@ -35,7 +35,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Coutinho Neto, Odemar Novaes, and Ramon Gomes da Silva. 2016. “Proposição de um fluxo de processos com base nos conceitos de Mapeamento de Processos e de Previsão de Demanda de um Departamento de Obras Viárias.” BSc Thesis, University of Para State.
+O. N. Coutinho Neto and R. G. da Silva, “Proposal of a process flow based on the concepts of Process Mapping and Demand Forecasting of a Road Works Department,” B.Sc. thesis, University of Para State, Belém, Brazil, 2016.
 
 ```bibtex
 @phdthesis{coutinhoneto2016proposicao,

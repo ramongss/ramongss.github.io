@@ -45,8 +45,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Fraccanabbia, Naylene, Ramon Gomes da Silva, Matheus Henrique Dal Molin Ribeiro, Sinvaldo Rodrigues Moreno, Leandro Santos Coelho, and Viviana Cocco Mariani. 2020. “Solar Power Forecasting Based on Ensemble Learning Methods.” International Joint Conference on Neural Networks (IJCNN) (Glasgow, United Kingdom), July, 1–7. https://doi.org/10.1109/ijcnn48605.2020.9206777.
-
+N. Fraccanabbia, R. G. da Silva, M. H. D. M. Ribeiro, S. R. Moreno, L. S. Coelho, and V. C. Mariani, “Solar Power Forecasting Based on Ensemble Learning Methods,” in *International Joint Conference on Neural Networks (IJCNN)*, Glasgow, Scotland, 2020, pp. 1–8, doi: 10.1109/IJCNN48605.2020.9206777.
 
 ```bibtex
 @inproceedings{fraccanabbia2020solar,

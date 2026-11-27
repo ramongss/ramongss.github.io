@@ -43,7 +43,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes da, Sinvaldo Rodrigues Moreno, Matheus Henrique Dal Molin Ribeiro, José Henrique Kleinübing Larcher, Viviana Cocco Mariani, and Leandro dos Santos Coelho. 2022. “Multi-Step Short-Term Wind Speed Forecasting Based on Multi-Stage Decomposition Coupled with Stacking-Ensemble Learning Approach.” International Journal of Electrical Power & Energy Systems 143 (December): 108504. https://doi.org/10.1016/j.ijepes.2022.108504.
+R. G. da Silva, S. R. Moreno, M. H. D. M. Ribeiro, J. H. K. Larcher, V. C. Mariani, and L. S. Coelho, “Multi-step short-term wind speed forecasting based on multi-stage decomposition coupled with stacking-ensemble learning approach,” *International Journal of Electrical Power & Energy Systems*, vol. 143, Art. no. 108504, 2022, doi: 10.1016/j.ijepes.2022.108504.
 
 ```bibtex
 @article{dasilva2022ijepes,

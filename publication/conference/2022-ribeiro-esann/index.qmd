@@ -48,7 +48,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Sinvaldo Rodrigues Moreno, Ramon Gomes da Silva, et al. 2022. “Wind Power Forecasting Based on Bagging Extreme Learning Machine Ensemble Model.” ESANN 2022 Proceedings, 345–50. https://doi.org/10.14428/esann/2022.ES2022-117.
+M. H. D. M. Ribeiro, S. R. Moreno, R. G. da Silva, J. H. K. Larcher, C. Canton, V. C. Mariani, and L. dos Santos Coelho, “Wind power forecasting based on bagging extreme learning machine ensemble model,” in *ESANN 2022 proceedings*, 2022, doi: 10.14428/esann/2022.es2022-117.
 
 ```bibtex
 @inproceedings{ribeiro2022esann,

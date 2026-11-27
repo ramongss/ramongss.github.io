@@ -43,7 +43,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes da, Matheus Henrique Dal Molin Ribeiro, Sinvaldo Rodrigues Moreno, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “A Novel Decomposition-Ensemble Learning Framework for Multi-Step Ahead Wind Energy Forecasting.” Energy 216 (119174). https://doi.org/10.1016/j.energy.2020.119174.
+R. G. da Silva, M. H. D. M. Ribeiro, S. R. Moreno, V. C. Mariani, and L. S. Coelho, “A novel decomposition-ensemble learning framework for multi-step ahead wind energy forecasting,” *Energy*, vol. 216, Art. no. 119174, 2021, doi: 10.1016/j.energy.2020.119174.
 
 ```bibtex
 @article{dasilva2020energy,

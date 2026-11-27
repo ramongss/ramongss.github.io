@@ -38,7 +38,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Da Silva, Ramon Gomes. 2019. “Proposal of an empirical theory for capacity estimation using Lot Streaming techniques.” Master Thesis, Pontifical Catholic University of Parana. https://pergamum-biblioteca.pucpr.br/acervo/349172.
+R. G. da Silva, “Proposal of an empirical theory for capacity estimation using Lot Streaming techniques,” M.S. thesis, Pontifical Catholic University of Parana, Curitiba, Brazil, 2019.
 
 ```bibtex
 @mastersthesis{dasilva2019proposal,

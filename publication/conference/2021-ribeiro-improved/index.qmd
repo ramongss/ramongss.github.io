@@ -44,7 +44,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, Sinvaldo Rodrigues Moreno, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “An Improved Ensemble Learning Model for Multi-Step Ahead Wind Power Generation Forecasting.” Proceedings of the 26th International Congress of Mechanical Engineering (Florianópolis, Brazil). https://doi.org/10.26678/abcm.cobem2021.cob2021-0166.
+M. H. D. M. Ribeiro, R. G. da Silva, S. R. Moreno, V. Mariani, and L. Coelho, “An improved ensemble learning model for multi-step ahead wind power generation forecasting,” in *Proceedings of the 26th International Congress of Mechanical Engineering*, Florianópolis, Brazil, 2021, doi: 10.26678/abcm.cobem2021.cob2021-0166.
 
 ```bibtex
 @inproceedings{ribeiro_improved_2021,

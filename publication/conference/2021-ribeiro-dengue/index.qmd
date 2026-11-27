@@ -42,9 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “Dengue Cases Forecasting Based on Extreme Gradient Boosting Ensemble with Coyote Optimization.” In Anais Do 15 Congresso Brasileiro de Inteligência Computacional, edited by Carmelo Jos’e Albanez Bastos Filho, Hugo Valadares Siqueira, Danton Diego Ferreira, Douglas Wildgrube Bertol, and Roberto C’elio Limão de Oliveira. SBIC. https://doi.org/10.21528/CBIC2021-36.
-
+M. H. D. M. Ribeiro, R. G. da Silva, V. C. Mariani, and L. S. Coelho, “Dengue cases forecasting based on extreme gradient boosting ensemble with coyote optimization,” in *Anais do 15 Congresso Brasileiro de Inteligência Computacional*, Joinville, SC, 2021, pp. 1–6, doi: 10.21528/CBIC2021-36.
 
 ```bibtex
 @inproceedings{ribeiro_dengue_2021,

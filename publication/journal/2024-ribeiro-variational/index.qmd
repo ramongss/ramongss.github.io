@@ -45,7 +45,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes Da Silva, Sinvaldo Rodrigues Moreno, et al. 2024. “Variational Mode Decomposition and Bagging Extreme Learning Machine with Multi-Objective Optimization for Wind Power Forecasting.” Applied Intelligence 54 (4): 3119–34. https://doi.org/10.1007/s10489-024-05331-2.
+M. H. D. M. Ribeiro, R. G. da Silva, S. R. Moreno, C. Canton, J. H. K. Larcher, S. F. Stefenon, V. C. Mariani, and L. S. Coelho, “Variational mode decomposition and bagging extreme learning machine with multi-objective optimization for wind power forecasting,” *Applied Intelligence*, pp. 1–16, 2024, doi: 10.1007/s10489-024-05331-2.
 
 ```bibtex
 @article{ribeiro2024Variational,

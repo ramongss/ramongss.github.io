@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Morais, Márcia de Fátima, Matheus Henrique Dal Molin Ribeiro, Ramon Gomes da Silva, Viviana Cocco Mariani, and Leandro Santos Coelho. 2022. “Discrete Differential Evolution Metaheuristics for Permutation Flow Shop Scheduling Problems.” Computers & Industrial Engineering 166 (107956). https://doi.org/10.1016/j.cie.2022.107956.
+M. F. Morais, M. H. D. M. Ribeiro, R. G. da Silva, V. C. Mariani, and L. S. Coelho, “Discrete differential evolution metaheuristics for permutation flow shop scheduling problems,” *Computers & Industrial Engineering*, vol. 166, Art. no. 107956, 2022, doi: 10.1016/j.cie.2022.107956.
 
 ```bibtex
 @article{morais_discrete_2022,

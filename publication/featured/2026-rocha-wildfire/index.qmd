@@ -42,8 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Rocha, Vinicius Lovatel, Ramon Gomes Da Silva, Gilson Adamczuk Oliveira, and Matheus Henrique Dal Molin Ribeiro. 2026. “Wildfire Spots Analysis and Forecasting: Evaluation of Univariate and Multivariate Based on Variational Mode Decomposition Models.” Applied Soft Computing 190 (March): 114606. https://doi.org/10.1016/j.asoc.2026.114606.
+V. L. Rocha, R. G. da Silva, G. A. Oliveira, and M. H. D. M. Ribeiro, “Wildfire spots analysis and forecasting: Evaluation of univariate and multivariate based on variational mode decomposition models,” *Applied Soft Computing*, vol. 190, Art. no. 114606, 2026, doi: 10.1016/j.asoc.2026.114606.
 
 ```bibtex
 @article{rocha2026wildfire,

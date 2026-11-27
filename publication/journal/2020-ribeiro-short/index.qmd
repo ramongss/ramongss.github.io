@@ -42,11 +42,11 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, Viviana Cocco Mariani, and Leandro Santos Coelho. 2020. “Short-Term Forecasting COVID-19 Cumulative Confirmed Cases: Perspectives for Brazil.” Chaos, Solitons & Fractals 135 (109853). https://doi.org/10.1016/j.chaos.2020.109853.
+M. H. D. M. Ribeiro, R. G. da Silva, V. C. Mariani, and L. dos Santos Coelho, “Short-term forecasting COVID-19 cumulative confirmed cases: Perspectives for Brazil,” *Chaos, Solitons & Fractals*, vol. 135, Art. no. 109853, 2020, doi: 10.1016/j.chaos.2020.109853.
 
 ```bibtex
 @article{ribeiro2020short,
- author = {Matheus Henrique Dal Molin Ribeiro and Ramon Gomes [da Silva] and Viviana Cocco Mariani and Leandro dos Santos Coelho},
+ author = {Matheus Henrique Dal Molin Ribeiro and Ramon Gomes {da Silva} and Viviana Cocco Mariani and Leandro dos Santos Coelho},
  doi = {https://doi.org/10.1016/j.chaos.2020.109853},
  issn = {0960-0779},
  journal = {Chaos, Solitons & Fractals},

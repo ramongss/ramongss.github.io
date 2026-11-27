@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, Sinvaldo Rodrigues Moreno, Viviana Cocco Mariani, and Leandro Santos Coelho. 2022. “Efficient Bootstrap Stacking Ensemble Learning Model Applied to Wind Power Generation Forecasting.” International Journal of Electrical Power & Energy Systems 136 (107712). https://doi.org/10.1016/j.ijepes.2021.107712.
+M. H. D. M. Ribeiro, R. G. da Silva, S. R. Moreno, V. C. Mariani, and L. S. Coelho, “Efficient bootstrap stacking ensemble learning model applied to wind power generation forecasting,” *International Journal of Electrical Power & Energy Systems*, vol. 136, Art. no. 107712, 2022, doi: 10.1016/j.ijepes.2021.107712.
 
 ```bibtex
 @article{ribeiro_efficient_2022,

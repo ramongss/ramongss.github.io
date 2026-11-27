@@ -44,7 +44,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Silva, Ramon Gomes da, Matheus Henrique Dal Molin Ribeiro, José Henrique Kleinübing Larcher, Viviana Cocco Mariani, and Leandro Santos Coelho. 2020. “Forecasting the Cumulative Cases of COVID-19 in Four Large Brazilian Cities Using Machine Learning Approaches.” INnovation for Systems Information and Decision Meeting (INSID) (Recife, Brazil), December, 60–67. http://insid.events/insid2020/wp-content/uploads/2020/12/Local-Proceedings-INSID-2020-1.pdf.
+R. G. da Silva, M. H. D. M. Ribeiro, J. H. K. Larcher, V. C. Mariani, and L. S. Coelho, “Forecasting the cumulative cases of COVID-19 in four large Brazilian cities using machine learning approaches,” in *INnovation for Systems Information and Decision meeting (INSID)*, Recife, Brazil, 2020, pp. 60–67.
 
 ```bibtex
 @inproceedings{dasilva2020insid,

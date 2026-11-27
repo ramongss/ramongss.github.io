@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Fornari, Cristiano, Helon Vicente Hultmann Ayala, and Ramon Gomes Da Silva. 2025. “Hybrid Machine Learning Approach for Predicting Feed Conversion Ratio in Broilers: Integrating Time-Series Analysis and Environmental Variables.” Paper presented at 28th International Congress of Mechanical Engineering. Proceedings of the 28th International Congress of Mechanical Engineering. https://doi.org/10.26678/ABCM.COBEM2025.COB2025-2556.
+C. Fornari, H. V. Hultmann Ayala, and R. G. Da Silva, “Hybrid Machine Learning Approach for Predicting Feed Conversion Ratio in Broilers: Integrating Time-Series Analysis and Environmental Variables,” in *Proceedings of the 28th International Congress of Mechanical Engineering*, 2025, doi: 10.26678/ABCM.COBEM2025.COB2025-2556.
 
 ```bibtex
 @inproceedings{fornari2025hybrid,

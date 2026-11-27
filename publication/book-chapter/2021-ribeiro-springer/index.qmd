@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Ribeiro, Matheus Henrique Dal Molin, Ramon Gomes da Silva, José Henrique Kleinübing Larcher, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “Ensemble Learning Models Coupled with Urban Mobility Information Applied to Predict COVID-19 Incidence Cases.” In Modeling, Control and Drug Development for COVID-19 Outbreak Prevention, edited by Ahmad Taher Azar and Aboul Ella Hassanien. Springer International Publishing. https://doi.org/10.1007/978-3-030-72834-2_24.
+M. H. D. M. Ribeiro, R. G. da Silva, J. H. K. Larcher, V. C. Mariani, and L. S. Coelho, “Ensemble learning models coupled with urban mobility information applied to predict COVID-19 incidence cases,” in *Modeling, Control and Drug Development for COVID-19 Outbreak Prevention*, A. T. Azar and A. E. Hassanien, Eds., Heidelberg, Germany: Springer International Publishing, 2021, p. 690.
 
 ```bibtex
 @incollection{ribeiro2021springer,

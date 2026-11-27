@@ -47,9 +47,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-
-Silva, Ramon Gomes da, Matheus Henrique Dal Molin Ribeiro, José Henrique Kleinübing Larcher, Viviana Cocco Mariani, and Leandro Santos Coelho. 2021. “Artificial Intelligence and Signal Decomposition Approach Applied to Retail Sales Forecasting.” In Anais Do 15 Congresso Brasileiro de Inteligência Computacional, edited by Carmelo Jos’e Albanez Bastos Filho, Hugo Valadares Siqueira, Danton Diego Ferreira, Douglas Wildgrube Bertol, and Roberto C’elio Limão de Oliveira. SBIC. https://doi.org/10.21528/CBIC2021-25.
-
+R. G. da Silva, M. H. D. M. Ribeiro, J. H. K. Larcher, V. C. Mariani, and L. S. Coelho, “Artificial intelligence and signal decomposition approach applied to retail sales forecasting,” in *Anais do 15 Congresso Brasileiro de Inteligência Computacional*, Joinville, SC, 2021, pp. 1–6, doi: 10.21528/CBIC2021-25.
 
 ```bibtex
 @inproceedings{silva_artificial_2021,

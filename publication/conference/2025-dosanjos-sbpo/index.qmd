@@ -40,7 +40,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Anjos, Doglas Querino Dos, Gilberto Reynoso Meza, and Ramon Gomes Da Silva. 2025. “Combination of Transformer-Based Models for Wind Data Forecasting.” Paper presented at LVII Brazilian Symposium on Operations Research. https://doi.org/10.59254/sbpo-2025-212309.
+D. Q. dos Anjos, G. Reynoso-Meza, and R. G. da Silva, “Combination of Transformer-Based Models for Wind Data Forecasting,” in *Proceedings of the LVII Brazilian Symposium on Operations Research*, Gramado, Brazil, 2025, doi: 10.59254/sbpo-2025-212309.
 
 ```bibtex
 @inproceedings{dosanjos2025combination,
