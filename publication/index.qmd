@@ -35,6 +35,7 @@ listing:
   - id: conference
     contents: "conference/*/*.qmd"
     type: default
+    page-size: 10
     filter-ui: true
     sort-ui: true
     date-format: "MMM YYYY"

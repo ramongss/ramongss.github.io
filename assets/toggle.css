@@ -1,0 +1,14 @@
+/* Bigger light/dark toggle: moon in light mode, sun in dark mode (bootstrap-icons glyphs) */
+.quarto-color-scheme-toggle .bi::before {
+  background-image: none !important;
+  font-family: "bootstrap-icons" !important;
+  content: "\f494"; /* moon-fill */
+  font-size: 1.3rem;
+  width: auto !important;
+  height: auto !important;
+  vertical-align: -0.2em;
+}
+
+.quarto-color-scheme-toggle.alternate .bi::before {
+  content: "\f5a1"; /* sun-fill */
+}

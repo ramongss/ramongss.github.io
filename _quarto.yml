@@ -37,6 +37,8 @@ format:
   html:
     theme:
       light: cosmo
+      dark: [cosmo, assets/dark.scss]
+    css: assets/toggle.css
     toc: true
     toc-depth: 2
     number-sections: false
