@@ -53,12 +53,12 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-F. D. Silva, M. A. Cardoso, V. R. Sommer, E. B. Severo, R. G. da Silva, V. Tafoya-Martinez, C. Q. Cardoso, I. L. R. Silva, Ribeiro, M. V. M. Figueredo, S. R. R. Junior, V. H. Alves, and G. Reynoso-Meza, “Classification of Leukocytes: Comparison of Different Feature Extraction and Machine Learning Approaches,” in *Proceedings of the 11th International Conference on Production Research – Americas*, Cham, 2023, pp. 260–267, doi: 10.1007/978-3-031-36121-0_32.
+F. D. Silva, M. A. Cardoso, V. R. Sommer, E. B. Severo, R. G. da Silva, V. Tafoya-Martinez, C. Q. Cardoso, I. L. R. Silva, M. V. M. Figueredo, S. R. R. Junior, V. H. A. Ribeiro, and G. Reynoso-Meza, “Classification of Leukocytes: Comparison of Different Feature Extraction and Machine Learning Approaches,” in *Proceedings of the 11th International Conference on Production Research – Americas*, Cham, 2023, pp. 260–267, doi: 10.1007/978-3-031-36121-0_32.
 
 ```bibtex
 @inproceedings{damicosilva_classification_2023,
  address = {Cham},
- author = {Silva, Fernanda D'amico and Cardoso, Milena Andreuzo and Sommer, Viviane R and Severo, Evair Borges and {da Silva}, Ramon Gomes and Tafoya-Martinez, Valeria and Cardoso, Carolina Queiroz and Silva, Ivan Lucas Reis and Ribeiro, and Figueredo, Marcus V. M. and Junior, Sergio R. R. and Victor Henrique Alves and Reynoso-Meza, Gilberto},
+ author = {Silva, Fernanda D'amico and Cardoso, Milena Andreuzo and Sommer, Viviane R and Severo, Evair Borges and {da Silva}, Ramon Gomes and Tafoya-Martinez, Valeria and Cardoso, Carolina Queiroz and Silva, Ivan Lucas Reis and Figueredo, Marcus V. M. and Junior, Sergio R. R. and Ribeiro, Victor Henrique Alves and Reynoso-Meza, Gilberto},
  editor = {Deschamps, Fernando and Pinheiro de Lima, Edson and Gouv{\^e}a da Costa, S{\'e}rgio E. and G. Trentin, Marcelo},
  booktitle = {Proceedings of the 11th International Conference on Production Research -- Americas},
  publisher = {Springer Nature Switzerland},

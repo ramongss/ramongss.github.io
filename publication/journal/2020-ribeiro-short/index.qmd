@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-M. H. D. M. Ribeiro, R. G. da Silva, V. C. Mariani, and L. dos Santos Coelho, “Short-term forecasting COVID-19 cumulative confirmed cases: Perspectives for Brazil,” *Chaos, Solitons & Fractals*, vol. 135, Art. no. 109853, 2020, doi: 10.1016/j.chaos.2020.109853.
+M. H. D. M. Ribeiro, R. G. da Silva, V. C. Mariani, and L. S. Coelho, “Short-term forecasting COVID-19 cumulative confirmed cases: Perspectives for Brazil,” *Chaos, Solitons & Fractals*, vol. 135, Art. no. 109853, 2020, doi: 10.1016/j.chaos.2020.109853.
 
 ```bibtex
 @article{ribeiro2020short,

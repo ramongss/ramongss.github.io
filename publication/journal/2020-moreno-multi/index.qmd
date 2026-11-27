@@ -42,7 +42,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-S. R. Moreno, R. G. da Silva, V. C. Mariani, and L. dos Santos Coelho, “Multi-step wind speed forecasting based on hybrid multi-stage decomposition model and long short-term memory neural network,” *Energy Conversion and Management*, vol. 213, Art. no. 112869, 2020, doi: 10.1016/j.enconman.2020.112869.
+S. R. Moreno, R. G. da Silva, V. C. Mariani, and L. S. Coelho, “Multi-step wind speed forecasting based on hybrid multi-stage decomposition model and long short-term memory neural network,” *Energy Conversion and Management*, vol. 213, Art. no. 112869, 2020, doi: 10.1016/j.enconman.2020.112869.
 
 ```bibtex
 @article{moreno2020multi,
