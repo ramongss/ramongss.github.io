@@ -1,0 +1,57 @@
+---
+title: "Hierarchical Time Series ARIMA Forecasting of Influenza-Derived SARS in Brazil"
+
+author:
+- "**Ramon Gomes da Silva**"
+- Oreoluwa Oluwatimilehin Oduntan
+
+date: "2026-09-28"
+
+publication: "*Proceedings of the LVIII Brazilian Symposium on Operations Research*"
+
+abstract: "Accurate forecasting of influenza-derived Severe Acute Respiratory Syndrome (SARS) cases is crucial for public health planning in large and heterogeneous countries such as Brazil. This study evaluates ARIMA models embedded in a Hierarchical Time Series (HTS) framework to generate coherent forecasts across country, regional, and state levels. Baseline ARIMA forecasts are reconciled using Bottom-Up, Top-Down, and Minimum Trace approaches. Forecast accuracy is assessed using RMSE, MAPE, improvement indices (IP), and Diebold-Mariano tests over multiple horizons. Results show that the ARIMA_MINTS method consistently outperforms the baseline, achieving an average IP of 2.44% across all series and gains of up to 6.50% at an 8-week horizon. At the state level, ARIMA_MINTS attains the highest average improvement (3.15%), surpassing alternative reconciliation methods. These findings demonstrate that incorporating error covariance structures substantially enhances forecast accuracy, particularly at more disaggregated hierarchical levels."
+
+categories:
+- Epidemiology
+- Hierarchical Time Series
+- ARIMA
+
+toc: false
+
+about:
+  id: heading
+  template: solana
+#   image: featured.png
+#   image-shape: rectangle
+#   image-width: 10em
+  links:
+    - text: DOI
+      href: https://doi.org/10.59254/sbpo-2026-232206
+      target: _blank
+    - text: Slides
+      href: "static/slides/2026_SBPO_ARIMA.pdf"
+      target: _blank
+---
+
+## Conference: Proceedings of the LVIII Brazilian Symposium on Operations Research
+
+::: {#heading}
+:::
+
+::: {.callout-note title="How to cite this work"}
+
+Silva, Ramon Gomes Da, and Oreoluwa Oluwatimilehin Oduntan. 2026. “Hierarchical Time Series ARIMA Forecasting of Influenza-Derived SARS in Brazil.” Paper presented at LVIII Brazilian Symposium on Operations Research. https://doi.org/10.59254/sbpo-2026-232206.
+
+```bibtex
+@inproceedings{dasilva2026hierarchical,
+ address = {Belo Horizonte, Brazil},
+ author = {Ramon Gomes {da Silva} and Oreoluwa Oluwatimilehin Oduntan},
+ booktitle = {Proceedings of the LVIII Brazilian Symposium on Operations Research},
+ doi = {10.59254/sbpo-2026-232206},
+ publisher = {Galoá},
+ title = {Hierarchical Time Series ARIMA Forecasting of Influenza-Derived SARS in Brazil},
+ year = {2026}
+}
+```
+
+:::
