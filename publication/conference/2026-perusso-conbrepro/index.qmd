@@ -1,0 +1,60 @@
+---
+title: "Dengue Case Forecasting Correlated with Climatic Factors Using Machine Learning Models"
+
+author:
+- Luíza Dalla Costa Perusso
+- Laryssa Rayane Zortea
+- "**Ramon Gomes da Silva**"
+- Matheus Henrique Dal Molin Ribeiro
+
+date: "2026-12-02"
+
+publication: "*Proceedings of the XVI Brazilian Conference on Production Engineering*"
+
+abstract: "As an epidemiological disease, dengue is characterized by case outbreaks and rapid spread across different regions of the world, heavily influenced by external factors such as climatic conditions and basic sanitation. The key of public health challenge is ensuring the availability of resources, professionals, and hospital wards during periods of peak disease activity. Time-series forecasting aids public authorities in decision-making; by interpreting historical dengue data, it is possible to model patterns and predict future behavior. This study utilizes data from DATASUS, covering January 2015 to December 2025, regarding suspected dengue cases in the southwestern region of Paraná, alongside data from the National Institute of Meteorology (INMET), specifically maximum and minimum temperatures and average relative humidity for the area, to analyze the influence of climate on case numbers. Both statistical and machine learning models were tested. The results indicate that, for statistical models, the exogenous variable contributes to lower error rates, reducing RMSE by up to 37.7% and MAE by 41.2%—whereas this is not the case for machine learning models."
+
+categories:
+- Dengue
+- Time Series
+- Climate
+
+toc: false
+
+about:
+  id: heading
+  template: solana
+#   image: featured.png
+#   image-shape: rectangle
+#   image-width: 10em
+  links:
+    - text: PDF
+      href: https://aprepro.org.br/anais-conbrepro/pdf/2026/CBR2026-00123.pdf
+      target: _blank
+    #- text: Slides
+    #  href: "static/slides/"
+    #  target: _blank
+---
+
+## Conference: Proceedings of the XVI Brazilian Conference on Production Engineering
+
+::: {#heading}
+:::
+
+::: {.callout-note title="How to cite this work"}
+
+L. D. C. Perusso, L. R. Zortea, R. G. da Silva, and M. H. D. M. Ribeiro, “Dengue Case Forecasting Correlated with Climatic Factors Using Machine Learning Models,” in *Proceedings of the XVI Brazilian Conference on Production Engineering*, Online, 2026. [Online]. Available: https://aprepro.org.br/anais-conbrepro/anais/2026/CBR2026-00123/
+
+```bibtex
+@inproceedings{perusso2026previsao,
+ address = {Online},
+ author = {Perusso, Luíza Dalla Costa and Zortea, Laryssa Rayane and {da Silva}, Ramon Gomes and Ribeiro, Matheus Henrique Dal Molin},
+ booktitle = {Proceedings of the XVI Brazilian Conference on Production Engineering},
+ issn = {2237-6143},
+ publisher = {APREPRO},
+ title = {Dengue Case Forecasting Correlated with Climatic Factors Using Machine Learning Models},
+ url = {https://aprepro.org.br/anais-conbrepro/anais/2026/CBR2026-00123/},
+ year = {2026}
+}
+```
+
+:::

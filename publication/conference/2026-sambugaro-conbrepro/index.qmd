@@ -1,0 +1,62 @@
+---
+title: "Heart Rate Variability Forecasting in an Endurance Athlete: An Experimental Study"
+
+author:
+- João Vitor de Souza Sambugaro
+- "**Ramon Gomes da Silva**"
+- Karla de Jesus
+- Matheus Henrique Dal Molin Ribeiro
+
+date: "2026-12-02"
+
+publication: "*Proceedings of the XVI Brazilian Conference on Production Engineering*"
+
+abstract: "Heart rate variability (HRV) is an important metric for monitoring physiological responses and recovery in endurance athletes. This study aimed to develop and evaluate machine learning models to predict next-day HRV in an endurance athlete using physiological data obtained from a wearable device and feature engineering techniques. A total of 120 days of data were analyzed, including variables related to HRV, heart rate, sleep, physical activity, stress, and performance. Stationarity, trend, seasonality, autocorrelation function, and Ljung–Box analyses were performed. Modeling was conducted using Ridge, Random Forest (RF), and eXtreme Gradient Boosting (XGBoost) algorithms, considering a D+1 forecasting horizon. Three experiments were conducted, involving raw features, the inclusion of derived features, and feature selection using SHapley Additive exPlanations (SHAP). XGBoost achieved the best performance with the refined features, reaching a Mean Absolute Error (MAE) of 1.3538 ms, Root Mean Squared Error (RMSE) of 1.6991 ms, and Coefficient of Determination (R²) of 0.8070. The SHAP analysis revealed a high relevance of variables related to the recent history of HRV itself, indicating temporal memory in the time series. The results demonstrate the potential of integrating time-series analysis, feature engineering, and machine learning for individualized HRV prediction and to support physiological monitoring in sports training."
+
+categories:
+- Heart Rate Variability
+- Machine Learning
+- Time Series
+- Endurance Sports
+- Physiological Forecasting
+
+toc: false
+
+about:
+  id: heading
+  template: solana
+#   image: featured.png
+#   image-shape: rectangle
+#   image-width: 10em
+  links:
+    - text: PDF
+      href: https://aprepro.org.br/anais-conbrepro/pdf/2026/CBR2026-00128.pdf
+      target: _blank
+    #- text: Slides
+    #  href: "static/slides/"
+    #  target: _blank
+---
+
+## Conference: Proceedings of the XVI Brazilian Conference on Production Engineering
+
+::: {#heading}
+:::
+
+::: {.callout-note title="How to cite this work"}
+
+J. V. S. Sambugaro, R. G. da Silva, K. de Jesus, and M. H. D. M. Ribeiro, “Heart Rate Variability Forecasting in an Endurance Athlete: An Experimental Study,” in *Proceedings of the XVI Brazilian Conference on Production Engineering*, Online, 2026. [Online]. Available: https://aprepro.org.br/anais-conbrepro/anais/2026/CBR2026-00128/
+
+```bibtex
+@inproceedings{sambugaro2026previsao,
+ address = {Online},
+ author = {Sambugaro, João Vitor de Souza and {da Silva}, Ramon Gomes and Jesus, Karla de and Ribeiro, Matheus Henrique Dal Molin},
+ booktitle = {Proceedings of the XVI Brazilian Conference on Production Engineering},
+ issn = {2237-6143},
+ publisher = {APREPRO},
+ title = {Heart Rate Variability Forecasting in an Endurance Athlete: An Experimental Study},
+ url = {https://aprepro.org.br/anais-conbrepro/anais/2026/CBR2026-00128/},
+ year = {2026}
+}
+```
+
+:::
