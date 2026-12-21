@@ -1,0 +1,60 @@
+---
+title: "Agile Project Management in Product Development: Integrating Digital Technologies through a Conceptual Framework"
+
+author:
+- Juliana Ribeiro Baptista
+- "**Ramon Gomes da Silva**"
+
+date: "2026-11-03"
+
+publication: "*Proceedings of the XXXIII Symposium of Industrial Engineering (SIMPEP)*"
+
+abstract: "Agile project management has been applied in contexts beyond software development, including the product development process (PDP) and environments influenced by digital transformation. However, the literature still presents limitations regarding the integration of agile project management, product development, and digital technologies. In this context, this study proposes a conceptual framework to support agile project management in product development environments. To this end, a systematic literature review was conducted in the Scopus database, using a protocol inspired by the PRISMA guidelines. After applying the selection criteria, a final portfolio of 18 articles was obtained. The results made it possible to identify three predominant thematic clusters: agile project management and organizational transformation; agile management applied to product development; and digital technologies applied to agile management and product development. The analysis revealed low integration among these clusters. As its main contribution, the study proposes a conceptual framework that positions agile project management as a central element in the articulation between product development and digital technologies, offering an integrated perspective for future research and applications in innovation environments."
+
+categories:
+- Agile Project Management
+- Product Development
+- Digital Technologies
+- Conceptual Framework
+- Systematic Literature Review
+
+toc: false
+
+about:
+  id: heading
+  template: solana
+#   image: featured.png
+#   image-shape: rectangle
+#   image-width: 10em
+  links:
+    - text: DOI
+      href: https://doi.org/10.29327/18097189-33.1626305
+      target: _blank
+    - text: Slides
+      href: "static/slides/2026_SIMPEP_JULIANA.pdf"
+      target: _blank
+---
+
+## Conference: Proceedings of the XXXIII Symposium of Industrial Engineering (SIMPEP)
+
+::: {#heading}
+:::
+
+::: {.callout-note title="How to cite this work"}
+
+J. R. Baptista and R. G. da Silva, “Agile Project Management in Product Development: Integrating Digital Technologies through a Conceptual Framework,” in *Proceedings of the XXXIII Symposium of Industrial Engineering (SIMPEP)*, Bauru, Brazil, 2026, doi: 10.29327/18097189-33.1626305.
+
+```bibtex
+@inproceedings{baptista2026agile,
+ address = {Bauru, Brazil},
+ author = {Juliana Ribeiro Baptista and Ramon Gomes {da Silva}},
+ booktitle = {Proceedings of the XXXIII Symposium of Industrial Engineering (SIMPEP)},
+ doi = {10.29327/18097189-33.1626305},
+ issn = {1809-7189},
+ publisher = {Even3},
+ title = {Agile Project Management in Product Development: Integrating Digital Technologies through a Conceptual Framework},
+ year = {2026}
+}
+```
+
+:::
