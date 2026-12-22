@@ -9,6 +9,7 @@ format:
     about:
       template: trestles
       image: /assets/images/avatar.jpg
+      image-shape: round
       links:
         - icon: github
           text: Github

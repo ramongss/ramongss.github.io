@@ -70,3 +70,7 @@
 
 /* The homepage already shows the big banner, so hide the strip there */
 body:has(.cfp-banner) #quarto-announcement { display: none !important; }
+
+/* Homepage photo: round with a thin ring, like the LinkedIn avatar */
+.about-image.round { border: 5px solid #dee2e6; }
+body.quarto-dark .about-image.round { border-color: #44475a; }
