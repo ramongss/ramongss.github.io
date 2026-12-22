@@ -14,6 +14,13 @@ website:
     title: "Ramon Gomes da Silva"
     description: "Research Professor and Data Scientist - machine learning, AI and time series forecasting."
     image: /assets/images/icon.png
+  # Announcement strip below the navbar on every page except the homepage (hidden there by assets/toggle.css). Remove after the submission deadline (14 Feb 2027)
+  announcement:
+    icon: megaphone-fill
+    dismissable: true
+    type: warning
+    position: below-navbar
+    content: "**Call for Papers · IJCIEOM 2027** · SPS5 – Time Series Forecasting for Intelligent and Sustainable Industrial and Operations Systems · PUC-Rio, June 14–16, 2027 · **Deadline: February 14, 2027** · [Submit your paper →](https://ijcieom.org/2027/call-for-papers.html#regular){target=\"_blank\"}"
   navbar:
     title: "Ramon Gomes da Silva"
     right:
