@@ -12,3 +12,39 @@
 .quarto-color-scheme-toggle.alternate .bi::before {
   content: "\f5a1"; /* sun-fill */
 }
+
+/* Call-for-papers banner on the homepage (index.qmd) */
+.cfp-banner {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #e85d04 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+.cfp-banner p { margin-bottom: 0.6rem; }
+.cfp-banner strong { color: #fff; }
+.cfp-banner p:nth-of-type(2) { font-size: 1.25rem; line-height: 1.35; }
+.cfp-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ffd166;
+}
+.cfp-banner .btn {
+  background: #ffd166;
+  color: #1e3c72;
+  font-weight: 700;
+  border: none;
+  margin-top: 0.4rem;
+  animation: cfp-pulse 2s ease-in-out infinite;
+}
+.cfp-banner .btn:hover { background: #fff; color: #1e3c72; }
+@keyframes cfp-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 209, 102, 0.7); }
+  50% { box-shadow: 0 0 0 10px rgba(255, 209, 102, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cfp-banner .btn { animation: none; }
+}

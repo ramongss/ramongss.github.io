@@ -35,6 +35,17 @@ format:
           target: _blank
 ---
 
+<!-- Remove after the submission deadline (14 Feb 2027) -->
+::: {.cfp-banner}
+[📣 Call for Papers · IJCIEOM 2027]{.cfp-kicker}
+
+**SPS5 – Time Series Forecasting for Intelligent and Sustainable Industrial and Operations Systems**
+
+PUC-Rio, Rio de Janeiro · June 14–16, 2027 · **Submission deadline: February 14, 2027**
+
+[Submit your paper →](https://ijcieom.org/2027/call-for-papers.html#regular){.btn target="_blank"}
+:::
+
 # `> Hello, World!` 👋
 
 I am **Ramon G. da Silva**, Ph.D. in Artificial Intelligence and Data Science 🎓 and currently working as Research Professor at [Industrial and Systems Engineering Graduate Program (PPGEPS) at PUCPR](https://www.pucpr.br/escola-politecnica/industrial-and-systems/).
