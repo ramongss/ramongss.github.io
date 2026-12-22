@@ -20,7 +20,7 @@ website:
     dismissable: true
     type: warning
     position: below-navbar
-    content: "**Call for Papers · IJCIEOM 2027** · SPS5 – Time Series Forecasting for Intelligent and Sustainable Industrial and Operations Systems · PUC-Rio, June 14–16, 2027 · **Deadline: February 14, 2027** · [Submit your paper →](https://ijcieom.org/2027/call-for-papers.html#regular){target=\"_blank\"}"
+    content: "**Call for Papers · IJCIEOM 2027** · SPS5 – Time Series Forecasting for Intelligent and Sustainable Industrial and Operations Systems · PUC-Rio, June 14–16, 2027 · **Deadline: February 14, 2027** · [Submit your paper →](https://ijcieom.org/2027/call-for-papers.html#special-sessions){target=\"_blank\"}"
   navbar:
     title: "Ramon Gomes da Silva"
     right:

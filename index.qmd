@@ -44,7 +44,7 @@ format:
 
 PUC-Rio, Rio de Janeiro · June 14–16, 2027 · **Submission deadline: February 14, 2027**
 
-[Submit your paper →](https://ijcieom.org/2027/call-for-papers.html#regular){.btn target="_blank"}
+[Submit your paper →](https://ijcieom.org/2027/call-for-papers.html#special-sessions){.btn target="_blank"}
 :::
 
 # `> Hello, World!` 👋
