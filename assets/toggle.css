@@ -48,3 +48,25 @@
 @media (prefers-reduced-motion: reduce) {
   .cfp-banner .btn { animation: none; }
 }
+
+/* Call-for-papers announcement strip (website.announcement in _quarto.yml) */
+#quarto-announcement {
+  background: linear-gradient(90deg, #1e3c72 0%, #2a5298 55%, #e85d04 100%);
+  color: #fff;
+  border: none;
+  font-size: 0.95rem;
+}
+#quarto-announcement strong { color: #ffd166; }
+#quarto-announcement a {
+  display: inline-block;
+  background: #ffd166;
+  color: #1e3c72;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.1rem 0.7rem;
+  border-radius: 999px;
+}
+#quarto-announcement a:hover { background: #fff; }
+
+/* The homepage already shows the big banner, so hide the strip there */
+body:has(.cfp-banner) #quarto-announcement { display: none !important; }
